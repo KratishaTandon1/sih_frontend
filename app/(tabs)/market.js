@@ -1,3 +1,3 @@
 // app/(tabs)/market.tsx
-import MarketScreen from "../../src/screens/MarketScreen";
+import MarketScreen from "../MarketScreen";
 export default MarketScreen;

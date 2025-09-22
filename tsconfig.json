@@ -11,7 +11,7 @@
     "**/*.tsx",
     ".expo/types/**/*.ts",
     "expo-env.d.ts",
-    "src/screens/MarketScreen.js",
+    "app/MarketScreen.js",
     "app/(tabs)/_layout.js",
     "app/index.js",
     "app/(tabs)/index.js",
